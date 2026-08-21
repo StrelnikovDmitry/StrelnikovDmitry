@@ -1,16 +1,27 @@
-## Hi there 👋
+## 16 years old hobby-developer
 
-<!--
-**StrelnikovDmitry/StrelnikovDmitry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About:
 
-Here are some ideas to get you started:
+#### Links
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Static Badge](https://img.shields.io/badge/Modrinth-%231bd96a?style=flat&logo=modrinth&logoColor=%231bd96a&labelColor=gray)](https://modrinth.com/user/Podvodniy_chert)
+
+#### I am not a vibe-coder
+All the code in my repositories is written entirely by me, but I use AI as a personal tutor. The AI tests and reviews the code, helping me understand which direction to take for my development and allowing me to continuously improve my skills.
+
+I'm against vibe-coding, but i admit AI is useful tool.
+
+---
+
+### My projects:
+- **Contract** - **mod** for **minecraft** adding **contracts** to the game. The goal of the project was to create a convenient tool for **RP** and **semi-RP** **servers**.
+- **Tuya** - **TUI** creating **lib** written in **C** with the central idea of **slices** - isolated areas of the terminal. 
+
+### Current activities:
+I am developing a lightweight C library for rendering TUIs, called **"Tuya"**.
+This was part of another one of my educational projects - **commandsToDo** - a CLI ToDo list in which dynamic arrays and strings were implemented from scratch in C.
+
+
+It is a part of the course I am taking. It learn how to work with graphic APIs (OpenGL and Vulkan) in C and C++
+
+To understand how works rendering  in 3d games and how to optimize my own projects to the maximum.
