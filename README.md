@@ -5,6 +5,7 @@
 #### Links
 
 [![Static Badge](https://img.shields.io/badge/Modrinth-%231bd96a?style=flat&logo=modrinth&logoColor=%231bd96a&labelColor=gray)](https://modrinth.com/user/Podvodniy_chert)
+[![Static Badge](https://img.shields.io/badge/Curseforge-%23f16436?style=flat&logo=curseforge&labelColor=gray&color=%23f16436)](https://www.curseforge.com/members/strelnikovdmitry/projects)
 
 #### I am not a vibe-coder
 All the code in my repositories is written entirely by me, but I use AI as a personal tutor. The AI tests and reviews the code, helping me understand which direction to take for my development and allowing me to continuously improve my skills.
